@@ -1,0 +1,9 @@
+#Faça um programa que receba a idade e diga se a pessoa é menor, maior ou idosa.
+
+idade = int(input("Quantos anos você tem?"))
+if idade < 18 :
+    print("Você é menor de idade")
+if idade >= 18: 
+    print("Você é maior de idade")
+if idade => 50:
+    print("Você é idoso(a)")

@@ -1,0 +1,7 @@
+nome = 'rick'
+idade = 19 
+bom_da_cabeça = False
+
+print(nome)
+print(idade)
+print(bom_da_cabeça)
